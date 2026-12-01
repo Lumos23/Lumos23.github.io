@@ -8,16 +8,16 @@ middle_name: (Lucy)
 last_name: He
 email: luxihe@princeton.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
- Luxi He's Homepage!
+  Luxi He's Homepage!
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: NLP, AI safety and alignment, law and policy # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon:  # ⚛️ the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: # ⚛️ the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://Lumos23.github.io # the base hostname & protocol for your site
-baseurl:  # the subpath of your site, e.g. /blog/. Leave blank for root
+baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
@@ -167,10 +167,10 @@ disqus_shortname: al-folio # put your disqus shortname
 # you can display them in your blog by adding a link to the RSS feed.
 # external_sources:
 #   - name: medium.com
-#     rss_url: 
+#     rss_url:
 #   - name: Google Blog
 #     posts:
-#       - url: 
+#       - url:
 #         published_date: 2024-05-14
 
 # -----------------------------------------------------------------------------
@@ -204,7 +204,7 @@ announcements:
 
 latest_posts:
   enabled: false
-  scrollable: false  # adds a vertical scroll bar if there are more than 3 new posts items
+  scrollable: false # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 
 # -----------------------------------------------------------------------------
@@ -284,7 +284,7 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt", "assets/js/search/*.js", "dec1-presentation/*"]
   uglifier_args:
     harmony: true
 
