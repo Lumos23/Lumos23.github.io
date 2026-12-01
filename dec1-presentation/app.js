@@ -333,6 +333,7 @@
     const HKEY = opts.storeKey || "dec1-host";
     let S = store.get(HKEY);
     if (!S || !S.code) S = { code: rid(4), started: false, cur: 0, revealed: {}, showAnswer: {}, players: {}, answers: {} };
+    if (!(S.cur >= 0 && S.cur < QS.length)) S.cur = 0;
     const save = () => store.set(HKEY, S);
     save();
     const peerOf = {}; // uid -> transport id
